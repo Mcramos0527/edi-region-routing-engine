@@ -1,0 +1,24 @@
+# Customer Exception Rules
+# Routing overrides evaluated BEFORE standard country mapping.
+# Rules are matched in priority order (lower = higher priority).
+
+exceptions:
+  - rule_id: "EXC-001"
+    customer_name_pattern: "ACME POLAND*"
+    source_country: "PL"
+    override_region: "R0E5"
+    override_entity: "UK & Ireland Entity"
+    sales_office: "*_UK*"
+    priority: 1
+    reason: "Contractual assignment to UK entity"
+    active: true
+
+  - rule_id: "EXC-002"
+    customer_name_pattern: "GLOBALTECH ROMANIA*"
+    source_country: "RO"
+    override_region: "R033"
+    override_entity: "Germany Entity"
+    sales_office: "*_DE*"
+    priority: 2
+    reason: "DACH regional management agreement"
+    active: true

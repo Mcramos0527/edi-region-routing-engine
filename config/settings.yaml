@@ -1,0 +1,4 @@
+# Application Settings
+default_region: "R999"
+default_entity: "Unassigned — Manual Review Required"
+log_level: "INFO"

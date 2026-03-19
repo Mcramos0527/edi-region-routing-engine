@@ -1,0 +1,59 @@
+# Country-to-Region Mapping Configuration
+# Maps ISO 3166-1 alpha-2 country codes to ERP regional entity codes.
+# Modifiable without code changes — restart the service to reload.
+
+mappings:
+  FR:
+    region: "R043"
+    entity: "France Entity"
+  CA:
+    region: "R043"
+    entity: "France Entity"
+  AT:
+    region: "R010"
+    entity: "Austria Entity"
+  DE:
+    region: "R033"
+    entity: "Germany Entity"
+  GB:
+    region: "R0E5"
+    entity: "UK & Ireland Entity"
+  IE:
+    region: "R0E5"
+    entity: "UK & Ireland Entity"
+  CZ:
+    region: "R044"
+    entity: "Czech Entity"
+  SE:
+    region: "R022"
+    entity: "Sweden Entity"
+  DK:
+    region: "R023"
+    entity: "Denmark Entity"
+  FI:
+    region: "R019"
+    entity: "Finland Entity"
+  NO:
+    region: "R024"
+    entity: "Norway Entity"
+  ES:
+    region: "R040"
+    entity: "Spain Entity"
+  PT:
+    region: "R041"
+    entity: "Portugal Entity"
+  BE:
+    region: "R012"
+    entity: "Belgium Entity"
+  NL:
+    region: "R018"
+    entity: "Netherlands Entity"
+  LU:
+    region: "R012"
+    entity: "Belgium Entity"
+  CH:
+    region: "R011"
+    entity: "Switzerland Entity"
+  IT:
+    region: "R042"
+    entity: "Italy Entity"
